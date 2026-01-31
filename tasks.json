@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "SDAIA WEEK SEVEN ASSIGNMENT",
+    "description": "easy fastapi project",
+    "priority": "low",
+    "status": "completed",
+    "assigned_to": 1
+  },
+  {
+    "id": 2,
+    "title": "SDAIA WEEK SEVEN ASSIGNMENT",
+    "description": "easy fastapi project",
+    "priority": "low",
+    "status": "DONE",
+    "assigned_to": 1
+  },
+  {
+    "id": 3,
+    "title": "SDAIA CAMP TASKS",
+    "description": "finish fastapi assignment in the following link :  https://github.com/HassanAlgoz/B5/tree/main/W7_App/M2",
+    "priority": "high",
+    "status": "pending",
+    "assigned_to": 3
+  }
+]

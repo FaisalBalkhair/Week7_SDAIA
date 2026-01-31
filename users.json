@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Mohammed",
+    "role": "admin",
+    "profile": {
+      "email": "me@life.whatever",
+      "phone": "0522222222"
+    }
+  },
+  {
+    "id": 2,
+    "name": "ahmed",
+    "role": "team member",
+    "profile": {
+      "email": "ahmed@life.whatever",
+      "phone": "0533333333"
+    }
+  },
+  {
+    "id": 3,
+    "name": "abdulrahman",
+    "role": "manager",
+    "profile": {
+      "email": "abdulrahman@life.whatever",
+      "phone": "0512345678"
+    }
+  },
+  {
+    "id": 4,
+    "name": "nawaf",
+    "role": "admin",
+    "profile": {
+      "email": "nawaf@life.whatever",
+      "phone": "05334343434"
+    }
+  }
+]

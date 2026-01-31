@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Environment variables
+.env
+
+# Database / volumes
+*.db
+pgdata/
+backups/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
